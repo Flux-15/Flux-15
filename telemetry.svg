@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t">
+<title id="t">Experimental systems telemetry illustration</title>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#171b32"/><stop offset="1" stop-color="#3a2945"/></linearGradient><linearGradient id="o" x2="1"><stop stop-color="#ffdb9f"/><stop offset="1" stop-color="#fa8d79"/></linearGradient></defs>
+<rect width="1200" height="300" rx="24" fill="url(#b)"/>
+<g font-family="monospace" fill="#fbe4c7"><text x="36" y="42" font-size="13" letter-spacing="4">INSTRUMENT PANEL // VISUAL DEMO</text><text x="1160" y="42" text-anchor="end" font-size="10" fill="#d3a7aa">NOT LIVE HARDWARE DATA</text></g>
+<!-- waveform -->
+<g transform="translate(55 95)">
+ <rect width="480" height="145" rx="12" fill="#10172a" stroke="#e9b99b" stroke-opacity=".35"/>
+ <g stroke="#8ca5bc" stroke-opacity=".18"><path d="M0 36H480M0 72H480M0 108H480M80 0V145M160 0V145M240 0V145M320 0V145M400 0V145"/></g>
+ <path d="M0 74H35L48 72L62 24L80 120L98 74H145L158 70L175 39L192 105L208 74H255L270 72L285 15L302 126L320 74H370L386 70L402 43L420 104L438 74H480" fill="none" stroke="#ffb68e" stroke-width="3">
+  <animate attributeName="stroke-dasharray" values="0 1000;1000 0" dur="3s" repeatCount="indefinite"/>
+ </path>
+ <text x="14" y="22" font-family="monospace" font-size="10" fill="#b9c9d7">OPTICAL / SENSOR SIGNAL</text>
+</g>
+<!-- radar -->
+<g transform="translate(760 166)">
+ <circle r="92" fill="#11182d" stroke="#d7b39f" stroke-opacity=".4"/>
+ <circle r="62" fill="none" stroke="#8da9c2" stroke-opacity=".35"/><circle r="32" fill="none" stroke="#8da9c2" stroke-opacity=".35"/>
+ <path d="M-92 0H92M0 -92V92M-65 -65L65 65M65 -65L-65 65" stroke="#8da9c2" stroke-opacity=".2"/>
+ <path d="M0 0L0 -90A90 90 0 0 1 75 -50Z" fill="#ffae8b" fill-opacity=".22">
+  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/>
+ </path>
+ <circle cx="28" cy="-30" r="4" fill="#ffe1a9"><animate attributeName="opacity" values="1;.1;1" dur="1.4s" repeatCount="indefinite"/></circle>
+ <circle cx="-52" cy="20" r="4" fill="#ffe1a9"><animate attributeName="opacity" values=".1;1;.1" dur="1.8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- bars -->
+<g transform="translate(930 95)" font-family="monospace" fill="#f6dfc5" font-size="11">
+ <text x="0" y="0" fill="#f4b28f">SYSTEM CHANNELS</text>
+ <text x="0" y="36">CONTROL</text><rect x="100" y="25" width="130" height="10" rx="5" fill="#54455b"/><rect x="100" y="25" width="105" height="10" rx="5" fill="url(#o)"><animate attributeName="width" values="70;118;70" dur="3s" repeatCount="indefinite"/></rect>
+ <text x="0" y="72">SENSING</text><rect x="100" y="61" width="130" height="10" rx="5" fill="#54455b"/><rect x="100" y="61" width="85" height="10" rx="5" fill="url(#o)"><animate attributeName="width" values="115;65;115" dur="3.7s" repeatCount="indefinite"/></rect>
+ <text x="0" y="108">COMMS</text><rect x="100" y="97" width="130" height="10" rx="5" fill="#54455b"/><rect x="100" y="97" width="112" height="10" rx="5" fill="url(#o)"><animate attributeName="width" values="85;125;85" dur="2.8s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
